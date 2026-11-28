@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Christmas Quest: Gains, Sweets &amp; Love</title>
+  <title>Let's test your gaming skills :P</title>
   <!-- Retro Arcade + Clean Modern Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -599,11 +599,11 @@
         <h2 class="pixel-font title-main" style="font-size: 0.95rem;">MERRY CHRISTMAS!</h2>
 
         <div class="gift-card-frame">
-          <div id="cardGreeting" class="letter-greeting">To My Favorite Player Two,</div>
-          <div id="cardMessage" class="letter-body">Merry Christmas! Even though we're miles apart right now, you're still my favorite person in the whole world.
-
-Here's a little fuel for your workouts, gaming sessions, and sweet tooth—and a few vouchers for when we're together next. I love you so much!</div>
-          <div id="cardSignoff" class="letter-signoff">Love always, Me ❤️</div>
+          <div id="cardGreeting" class="letter-greeting">To my darling boy,</div>
+          <div id="cardMessage" class="letter-body">Merry Christmas! Even though we're miles apart right now, you're still my favorite person in the whole world. I wish i could spend Christmas with you, but who knows, maybe next year :P
+            
+Keep working towards your goals, winning your games, and thinking of me! :P Here are three random vouchers just because <3 </div>
+          <div id="cardSignoff" class="letter-signoff">I love you always,Zoe <3</div>
         </div>
 
         <div class="vouchers-title">🎟️ Tap to Redeem Your Vouchers:</div>
@@ -612,32 +612,6 @@ Here's a little fuel for your workouts, gaming sessions, and sweet tooth—and a
         <button id="btnPlayAgainFromWin" class="btn-secondary">Play Mini-Game Again 🎮</button>
       </div>
     </div>
-
-    <!-- 4. CUSTOMIZE & GENERATE SHARE LINK OVERLAY (For Girlfriend) -->
-    <div id="customizeScreen" class="overlay hidden">
-      <div class="card-box" style="text-align: left;">
-        <div style="text-align: center;">
-          <div class="badge-festive">✨ PERSONALIZE YOUR QR LINK ✨</div>
-          <h2 class="pixel-font title-main" style="font-size: 0.85rem;">EDIT CHRISTMAS CARD</h2>
-          <p class="subtitle" style="font-size: 0.78rem; margin-bottom: 14px;">
-            Customize your message below, then copy your personalized URL to turn into a QR code!
-          </p>
-        </div>
-
-        <div class="form-group">
-          <label for="inputTo">Recipient Name / Nickname</label>
-          <input id="inputTo" class="form-input" type="text" placeholder="e.g. To My Favorite Player Two," />
-        </div>
-
-        <div class="form-group">
-          <label for="inputFrom">Your Sign-Off</label>
-          <input id="inputFrom" class="form-input" type="text" placeholder="e.g. Love always, [Your Name] ❤️" />
-        </div>
-
-        <div class="form-group">
-          <label for="inputMsg">Your Christmas Love Note</label>
-          <textarea id="inputMsg" class="form-textarea" placeholder="Write your Christmas note here..."></textarea>
-        </div>
 
         <div class="form-group">
           <label for="inputV1">Voucher 1</label>
@@ -673,12 +647,12 @@ Here's a little fuel for your workouts, gaming sessions, and sweet tooth—and a
     // 1. DEFAULT & URL-PARAMETER PERSONALIZATION
     // ==========================================
     const defaultGiftData = {
-      to: "To My Favorite Player Two,",
-      from: "Love always, Your Girlfriend ❤️",
-      msg: "Merry Christmas! Even though we're miles apart right now, you're still my favorite person in the whole world.\n\nKeep crushing your workouts, winning your games, and eating all the sweets. Here are three vouchers for when we're together next—I love you so much!",
-      v1: "🎮 1 Co-op Gaming Marathon (Your Pick)",
-      v2: "🍔 Post-Workout Cheat Meal Together",
-      v3: "💆‍♂️ 1 Unlimited Back Massage"
+      to: "To my darling boy,",
+      from: "I love you always, Zoe <3",
+      msg: "Merry Christmas! Even though we're miles apart right now, you're still my favorite person in the whole world.\n\nKeep working towards your goals, winning your games, and thinking of me :P Here are three random vouchers just because <3 Mwah",
+      v1: "🎮 1 Gaming session (I can't refuse any game)",
+      v2: "💖 3 Wishes (But actually pick something i wouldn't normally do",
+      v3: "💆‍♂️ Unlimited back & arm scratches"
     };
 
     let giftData = { ...defaultGiftData };
